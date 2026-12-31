@@ -2,6 +2,11 @@
 
 QuickConvert is a small unit converter website I made using HTML, CSS and JavaScript. It helps convert different units without having to calculate everything manually.
 
+## Demo Link https://aadarsh-programmer.github.io/QuickConvert/
+
+## Screenshot <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/458b5540-1b72-406a-be85-6844af39185e" />
+
+
 ## Features
 - Convert kilometres, metres and centimetres.
 - Convert kilograms, grams and milligrams.
