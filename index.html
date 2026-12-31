@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+        <title>QuickConvert</title>
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+    <body>
+
+        <div class="container">
+
+            <header>
+                <h1>QuickConverter</h1>
+                <p>Convert units quickly and easily.</p>
+                </header>
+
+                <div class="converter">
+                    <h2>Unit Converter</h2>
+
+                    <label for="category">Choose Category</label>
+                    <select id="category">
+                        <option value="length">Length</option>
+                        <option value="weight">Weight</option>
+                        <option value="temperature">Temperature</option>
+
+                    </select>
+                    <label for="inputValue">Enter Value</label>
+                    <input type="number" id="inputvalue" placeholder="Enter a number">
+
+                    <div class="unit-row">
+                        <div>
+                            <label for="fromUnit">From</label>
+                            <select id="fromUnit"></select>
+                        </div>
+                        <label for="toUnit">To</label>
+                        <select id="toUnit"></select>
+                    </div>
+                </div>
+                
+                <button id="convertBtn">Convert</button>
+
+                <div class="result">
+                    <p>Converted Result</p>
+                    <h2 id="result">0</h2>
+                    <button id="copyBtn">Copy Result</button>
+                </div>    
+                
+                <button id="clearBtn" class="clear-btn">Clear</button>
+
+
+               </div>
+
+               <footer>
+                <p> Made with HTML,CSS, and JavaScript</p>
+               </footer>
+
+            </div>
+            <script src="script.js"></script>
+    </body>
+</html>
