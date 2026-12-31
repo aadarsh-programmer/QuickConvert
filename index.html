@@ -1,62 +1,88 @@
+
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">  
-        <title>QuickConvert</title>
-        <link rel="stylesheet" href="style.css">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickConverter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-    </head>
-    <body>
+<body>
 
-        <div class="container">
+    <header>
+        <h1>QuickConverter</h1>
+        <p>Convert units quickly and easily.</p>
+    </header>
 
-            <header>
-                <h1>QuickConverter</h1>
-                <p>Convert units quickly and easily.</p>
-                </header>
+    <main class="container">
 
-                <div class="converter">
-                    <h2>Unit Converter</h2>
+        <section class="converter">
 
-                    <label for="category">Choose Category</label>
-                    <select id="category">
-                        <option value="length">Length</option>
-                        <option value="weight">Weight</option>
-                        <option value="temperature">Temperature</option>
+            <h2>Unit Converter</h2>
 
-                    </select>
-                    <label for="inputValue">Enter Value</label>
-                    <input type="number" id="inputvalue" placeholder="Enter a number">
+            <label for="category">Choose Category</label>
+            <select id="category">
+                <option value="length">Length</option>
+                <option value="weight">Weight</option>
+                <option value="temperature">Temperature</option>
+                <option value="time">Time</option>
+            </select>
 
-                    <div class="unit-row">
-                        <div>
-                            <label for="fromUnit">From</label>
-                            <select id="fromUnit"></select>
-                        </div>
-                        <label for="toUnit">To</label>
-                        <select id="toUnit"></select>
-                    </div>
+            <label for="inputValue">Enter Value</label>
+            <input
+                type="number"
+                id="inputValue"
+                placeholder="Enter a number"
+            >
+
+            <div class="unit-row">
+
+                <div class="unit-box">
+                    <label for="fromUnit">From</label>
+                    <select id="fromUnit"></select>
                 </div>
-                
-                <button id="convertBtn">Convert</button>
 
-                <div class="result">
-                    <p>Converted Result</p>
-                    <h2 id="result">0</h2>
-                    <button id="copyBtn">Copy Result</button>
-                </div>    
-                
-                <button id="clearBtn" class="clear-btn">Clear</button>
+                <button id="swapBtn" type="button" class="swap-btn">
+                    ⇄
+                </button>
 
-
-               </div>
-
-               <footer>
-                <p> Made with HTML,CSS, and JavaScript</p>
-               </footer>
+                <div class="unit-box">
+                    <label for="toUnit">To</label>
+                    <select id="toUnit"></select>
+                </div>
 
             </div>
-            <script src="script.js"></script>
-    </body>
+
+            <button id="convertBtn" type="button">
+                Convert
+            </button>
+
+        </section>
+
+        <section class="result-box">
+
+            <p>Converted Result</p>
+
+            <h2 id="result">0</h2>
+
+            <button id="copyBtn" type="button">
+                Copy Result
+            </button>
+
+        </section>
+
+        <button id="clearBtn" type="button" class="clear-btn">
+            Clear
+        </button>
+
+    </main>
+
+    <footer>
+        <p>Made with HTML, CSS, and JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
 </html>
